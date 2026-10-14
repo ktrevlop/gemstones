@@ -1,0 +1,13 @@
+# Python packages used by the scripts in this repository.
+# Tested with Python 3.12.10 and the versions below, on Windows.
+# OpenSeesPy 3.7.0.4 is the version used for the results in the paper. The OpenSees
+# library itself is in a separate package for each operating system; it is pinned too.
+openseespy==3.7.0.4
+openseespywin==3.7.0.4; platform_system == "Windows"
+openseespylinux==3.7.0.4; platform_system == "Linux"
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+h5py==3.16.0
+fastparquet==2026.9.0
+requests==2.34.2

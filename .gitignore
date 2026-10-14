@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# Downloaded with esm_gm_download.py
+data_store/gm_data_ACC_VEL_DIS_SA_SD/
+data_store/weak_gm/
